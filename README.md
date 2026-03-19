@@ -1,6 +1,10 @@
 # github-api-autocomplete
-[My Project](https://verai98.github.io/github-api-autocomplete/)
 
+### Registration
+![Registration](2.png)
 
-![App Screenshot](1.png)
-![App Screenshot](/2.png)
+### Login
+![Login](3.png)
+
+### Current User
+![Current User](1.png)
